@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "soundsight",
+  "version": "1.0.0",
+  "name": "SoundSight",
+  "environment": "client",
+  "entrypoints": { "client": ["soundsight.SoundSight"] },
+  "depends": { "minecraft": "26.3", "fabricloader": ">=0.19.5", "fabric-api": "*" }
+}
